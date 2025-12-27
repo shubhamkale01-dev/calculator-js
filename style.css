@@ -36,3 +36,31 @@ button {
 .zero {
   grid-column: span 2;
 }
+/* =========================
+   Mobile Responsive Styles
+   ========================= */
+
+@media (max-width: 480px) {
+
+  body {
+    padding: 10px;
+  }
+
+  .calculator {
+    width: 100%;
+    max-width: 360px;
+    padding: 15px;
+  }
+
+  #display {
+    height: 60px;
+    font-size: 26px;
+  }
+
+  button {
+    padding: 18px;
+    font-size: 20px;
+  }
+
+}
+
