@@ -63,4 +63,23 @@ button {
   }
 
 }
+/* Light Mode */
+body.light {
+  background: #f2f2f2;
+}
+
+body.light .calculator {
+  background: #ffffff;
+}
+
+body.light #display {
+  background: #f9f9f9;
+  color: #000;
+}
+
+body.light button {
+  background: #e0e0e0;
+  color: #000;
+}
+
 
