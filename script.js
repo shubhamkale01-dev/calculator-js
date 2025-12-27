@@ -40,4 +40,17 @@ document.addEventListener("keydown", function (event) {
     clearDisplay();
   }
 });
+// Dark / Light mode toggle
+const toggleBtn = document.getElementById("themeToggle");
+
+toggleBtn.addEventListener("click", function () {
+  document.body.classList.toggle("light");
+
+  if (document.body.classList.contains("light")) {
+    toggleBtn.textContent = "🌞 Light Mode";
+  } else {
+    toggleBtn.textContent = "🌙 Dark Mode";
+  }
+});
+
 
